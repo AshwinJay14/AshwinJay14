@@ -123,9 +123,6 @@ As a member of the GitDojo organisation, I help build an interactive environment
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AshwinJay14&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ashwin's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshwinJay14&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Ashwin's most used languages" />
-<br />
 <img src="https://streak-stats.demolab.com?user=AshwinJay14&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=38BDF8&currStreakLabel=93C5FD&currStreakNum=FFFFFF&sideLabels=93C5FD&sideNums=FFFFFF&dates=64748B" alt="Ashwin's GitHub contribution streak" />
 
 </div>
