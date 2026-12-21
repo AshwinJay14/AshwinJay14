@@ -119,30 +119,6 @@ As a member of the GitDojo organisation, I help build an interactive environment
 
 ---
 
-## GitHub activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=AshwinJay14&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=38BDF8&currStreakLabel=93C5FD&currStreakNum=FFFFFF&sideLabels=93C5FD&sideNums=FFFFFF&dates=64748B" alt="Ashwin's GitHub contribution streak" />
-
-</div>
-
----
-
-## Contribution activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AshwinJay14/AshwinJay14/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AshwinJay14/AshwinJay14/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/AshwinJay14/AshwinJay14/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
-
 <div align="center">
 
 ### Let’s build software that earns its place in the real world.
