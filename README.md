@@ -119,6 +119,16 @@ As a member of the GitDojo organisation, I help build an interactive environment
 
 ---
 
+## GitHub activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AshwinJay14&theme=tokyonight&hide_border=true&background=0D1117&ring=60A5FA&fire=38BDF8&currStreakLabel=93C5FD&currStreakNum=FFFFFF&sideLabels=93C5FD&sideNums=FFFFFF&dates=94A3B8" alt="Ashwin's total GitHub contributions, current streak and longest streak" />
+
+</div>
+
+---
+
 <div align="center">
 
 ### Let’s build software that earns its place in the real world.
